@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Sat Aug 23 01:48:23 MYT 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.17.1.0 - (1913217): instance a816c00e-0198-d2e5-5bb5-00000ec365a0 
+on database directory /Users/jiale/Documents/GitHub/final-project-jiale2004/foodsharesystem with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@76ed5528 
+Loaded from file:/Users/jiale/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/apache/derby/derby/10.17.1.0/derby-10.17.1.0.jar
+java.vendor=Oracle Corporation
+java.runtime.version=21.0.7+8-LTS-245
+user.dir=/Users/jiale/Documents/GitHub/final-project-jiale2004
+os.name=Mac OS X
+os.arch=aarch64
+os.version=15.6.1
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''

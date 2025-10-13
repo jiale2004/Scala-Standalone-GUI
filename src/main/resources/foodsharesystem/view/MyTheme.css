@@ -1,0 +1,336 @@
+/**
+=======CSS For Main View========
+ */
+#mainLayer {
+    -fx-background-color: #AB9780ff;
+}
+#main_titlePane {
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-background-color: #D8D9DBff;
+}
+
+#main_BGPane {
+    -fx-background-image: url("/images/6.jpg");
+    -fx-background-radius: 25px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-size: 100%;
+    -fx-background-position: center;
+}
+
+/**
+======= CSS For Login Page ========
+ */
+#Login_LeftPane {
+    -fx-background-color: #C9C1BFff; /* green shade */
+}
+
+#Login_RightPane {
+    -fx-background-image: url("/images/6.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/**
+======= CSS For Register Page ========
+ */
+
+#Register_LeftPane {
+    -fx-background-image: url("/images/5.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+#Register_RightPane {
+    -fx-background-color: #90997Cff;
+
+}
+
+#registerUsername{
+    -fx-background-color: #ffffff;
+    -fx-font-color: #000000;
+}
+#registerEmail{
+    -fx-background-color: #ffffff;
+    -fx-font-color: #000000;
+}
+
+#registerPassword{
+    -fx-background-color: #ffffff;
+    -fx-font-color: #000000;
+}
+
+#succeed_registerStatus{
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-background-color: #D8D9DBff;
+}
+
+#failed_registerStatus{
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-background-color: #D8D9DBff;
+}
+
+#failed_loginStatus {
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-background-color: #D8D9DBff;
+}
+
+#succeed_loginStatus {
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+    -fx-background-color: #e8c999;
+}
+
+/**
+======= CSS For Dashboard Page ========
+ */
+#dashBoard_leftPane {
+    -fx-background-color: #C9C1BFff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+#sloganPane{
+    -fx-background-color: #AE8F72ff;
+    -fx-border-color: #AE8F72ff;
+    -fx-border-radius: 0 25px ;
+    -fx-background-radius: 0 25px;
+}
+#cart_leftPane{
+    -fx-background-color: #C9C1BFff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+#icon {
+    -fx-background-image: url("/images/Food_Icon.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-radius: 25px;
+}
+
+
+#dashboard_BG{
+    -fx-background-image: url("/images/6.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-radius: 25px;
+}
+
+#scrollPane{
+    -fx-background-color: #DCCFC0;
+
+}
+
+/**
+======= CSS For Reset Password Page ========
+ */
+
+#reset_Icon{
+    -fx-background-image: url("/images/reset.png");
+    -fx-background-size: 70%;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+#reset_Pane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#reset_PasswordPane{
+    -fx-background-color: #AE8F72ff;
+}
+
+#reset_PasswordBG{
+    -fx-background-image: url("/images/BG1.jpeg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+#emailNotFoundMessage{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#fillAllFields{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#invalidEmail{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#invalidPassword{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#passwordsDoNotMatch{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+#success{
+    -fx-background-color: #ffffff;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+    -fx-background-radius: 25px;
+}
+
+/**
+======= CSS For Main Interface Page ========
+ */
+
+#searchBar{
+    -fx-background-color: #ffffff;
+    -fx-font-color: #000000;
+}
+
+#toolBar{
+    -fx-background-color: #AE8F72ff;
+    -fx-background-radius: 30px;
+    -fx-border-color: #AE8F72ff;
+    -fx-border-width: 2px;
+    -fx-border-radius: 25px;
+}
+
+#logout_Icon{
+    -fx-background-image: url("/images/enter.png");
+    -fx-background-size: 80%;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-radius: 25px;
+}
+
+#display1 {
+    -fx-background-image: url("/images/F1.png");
+    -fx-background-size: 180%;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+}
+
+#display2 {
+    -fx-background-image: url("/images/F2.png");
+    -fx-background-size: 280;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+}
+
+#display3 {
+    -fx-background-image: url("/images/F3.png");
+    -fx-background-size: 280;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+}
+
+
+#display4 {
+    -fx-background-image: url("/images/F4.png");
+    -fx-background-size: 280;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+}
+
+#display5 {
+    -fx-background-image: url("/images/F5.png");
+    -fx-background-size: 300;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+
+}
+
+#display6{
+    -fx-background-image: url("/images/F6.png");
+    -fx-background-size:  160%;
+    -fx-background-position: center;
+    -fx-border-color: #000000;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 25px;
+}
+
+#cart_Icon{
+    -fx-background-image: url("/images/cart.png");
+    -fx-background-size: 80%;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-radius: 25px;
+}
+
+#mainInterfaceBG{
+    -fx-background-image: url("/images/BG1.jpeg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+#tableRightPane{
+    -fx-background-color: #DCCFC0;
+}
+
+#itemTable{
+    -fx-background-color: #e8c999;
+}
+
+/**========CSS for Cart Page========*/
+#cart_BG{
+    -fx-background-image: url("/images/BG1.jpeg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* CSS HEX */
+/*--silver: #C9C1BFff;*/
+/*--platinum: #D8D9DBff;*/
+/*--lion: #AE8F72ff;*/
+/*--khaki: #AB9780ff;*/
+/*--moss-green: #90997Cff;*/
